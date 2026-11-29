@@ -13,7 +13,7 @@
     "pct3ResTime" : 19.0,
     "throughput" : 52.63157894736842,
     "receivedKBytesPerSec" : 8.532072368421053,
-    "sentKBytesPerSec" : 13.980263157894738
+    "sentKBytesPerSec" : 14.083059210526317
   },
   "Total" : {
     "transaction" : "Total",
@@ -29,6 +29,6 @@
     "pct3ResTime" : 19.0,
     "throughput" : 52.63157894736842,
     "receivedKBytesPerSec" : 8.532072368421053,
-    "sentKBytesPerSec" : 13.980263157894738
+    "sentKBytesPerSec" : 14.083059210526317
   }
 }
